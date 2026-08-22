@@ -1,0 +1,6 @@
+{
+  "name": "Balaji Tent House",
+  "description": "Event & Wedding Decorators in Bhakrota, Jaipur. Royal Tents, Stage Decor, Lighting, Catering & Sound Systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

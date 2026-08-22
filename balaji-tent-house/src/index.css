@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #FDFBF7;
+  --ink: #2D241E;
+  --accent: #8E2424;
+  --gold: #C5A059;
+  --muted: #E8E2D9;
+  --f-serif: 'Cinzel', 'Georgia', serif;
+  --f-sans: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--f-sans);
+    background-color: var(--bg);
+    color: var(--ink);
+  }
+  
+  h1, h2, h3, .font-royal, .serif {
+    font-family: var(--f-serif);
+  }
+}
+
+.gold-text {
+  color: #C5A059;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #C5A059 0%, #E8D3A7 50%, #A37F38 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.royal-red-gradient {
+  background: linear-gradient(135deg, #8E2424 0%, #A82E2E 60%, #681818 100%);
+}
+
+.bg-accent {
+  background-color: #8E2424;
+}
+
+.border-gold {
+  border-color: #C5A059;
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 15px rgba(197, 160, 89, 0.25);
+}
+
+.dot-pattern {
+  background-image: radial-gradient(#C5A059 1px, transparent 1px);
+  background-size: 20px 20px;
+  opacity: 0.12;
+}
+
+.service-card {
+  background: white;
+  border: 1px solid #E8E2D9;
+  border-radius: 12px;
+  padding: 1.25rem;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.service-card:hover {
+  border-color: #C5A059;
+}
+
